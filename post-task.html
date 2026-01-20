@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Post a Task - Chota Mota Kam.com</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Chota Mota Kam.com</h1>
+    <nav>
+      <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="post-task.html">Post Task</a></li>
+        
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Post a Task</h2>
+    <form action="#" method="post" class="register-form">
+      <label for="title">Task Title</label>
+      <input type="text" id="title" name="title" placeholder="e.g. Fix my fan" required />
+
+      <label for="category">Task Category</label>
+      <select id="category" name="category" required>
+        <option value="">Select Category</option>
+        <option value="cleaning">Cleaning</option>
+        <option value="plumbing">Plumbing</option>
+        <option value="electrician">Electrician</option>
+        <option value="tutor">Tutor</option>
+        <option value="delivery">Delivery</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="description">Task Description</label>
+      <textarea id="description" name="description" rows="4" placeholder="Describe the task..." required></textarea>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" required />
+
+      <label for="budget">Budget (in ₹)</label>
+      <input type="number" id="budget" name="budget" required />
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" name="date" required />
+
+      <button type="submit">Post Task</button>
+    </form>
+  </section>
+
+ 
+</body>
+</html>

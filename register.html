@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register - Chota Mota Kam.com</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Chota Mota Kam.com</h1>
+    <nav>
+      <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="post-task.html">Post Task</a></li>
+        
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Register</h2>
+    <form action="#" method="post" class="register-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="role">I am a:</label>
+<select id="role" name="role" onchange="toggleExtraFields(this.value)">
+  <option value="seeker">Job Seeker</option>
+  <option value="poster">Job Poster</option>
+</select>
+
+<div id="seeker-fields" style="display: none;">
+  <label for="skill">Skill / Job Type</label>
+  <input type="text" id="skill" name="skill" placeholder="e.g. Electrician, Tutor, Delivery" />
+
+  <label for="experience">Experience</label>
+  <input type="text" id="experience" name="experience" placeholder="e.g. 2 years" />
+
+  <label for="availability">Availability</label>
+  <input type="text" id="availability" name="availability" placeholder="e.g. Weekends, Evening" />
+  
+    <label for="fees">Expected Fees</label>
+  <input type="text" id="fees" name="fees" placeholder="e.g. ₹200 per hour" />
+
+</div>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required />
+
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+ 
+<script>
+  function toggleExtraFields(role) {
+    const seekerFields = document.getElementById('seeker-fields');
+    if (role === 'seeker') {
+      seekerFields.style.display = 'block';
+    } else {
+      seekerFields.style.display = 'none';
+    }
+  }
+</script>
+</body>
+</html>
